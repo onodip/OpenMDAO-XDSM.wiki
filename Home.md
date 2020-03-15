@@ -37,21 +37,13 @@ file that was created when running the model.
 
 </div>
 
-<div class="note">
-
-<div class="title">
-
-Note
-
-</div>
+**Note**
 
 If `final_setup` isn't called in the script (either directly or as a
 result of `run_model` or `run_driver`) then nothing will happen. Also,
 when using the command line version, even if the script does call
 `run_model` or `run_driver`, the script will terminate after
 `final_setup` and will not actually run the model.
-
-</div>
 
 The `openmdao xdsm` command will generate an XDSM diagram of the model
 that is viewable in a browser, for example:
