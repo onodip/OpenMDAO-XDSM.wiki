@@ -63,7 +63,7 @@ You can do the same thing programmatically by calling the
 
 <div class="autofunction" data-noindex="">
 
-openmdao.visualization.xdsm\_viewer.xdsm\_writer.write\_xdsm
+omxdsm.write\_xdsm
 
 </div>
 
