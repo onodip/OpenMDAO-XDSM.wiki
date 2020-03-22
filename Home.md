@@ -7,15 +7,15 @@ more information about XDSM diagrams see
 The diagrams can be in the form of HTML or LaTeX files.
 
 To use the feature which generates LaTeX ('tex') files, you will need to
-install PyXDSM. This can be done as follows:
+install pyXDSM. This can be done as follows:
 
-``` none
+```
 pip install git+https://github.com/mdolab/pyXDSM
 ```
 
 or:
 
-``` none
+```
 git clone https://github.com/mdolab/pyXDSM
 cd pyXDSM
 python setup.py install
@@ -48,7 +48,7 @@ when using the command line version, even if the script does call
 The `openmdao xdsm` command will generate an XDSM diagram of the model
 that is viewable in a browser, for example:
 
-``` none
+```
 openmdao xdsm openmdao/test_suite/scripts/circuit_with_unconnected_input.py
 ```
 
@@ -97,6 +97,6 @@ Here are some code snippets showing the two cases.
 In the latter case, you could view the XDSM diagram at a later time
 using the command:
 
-``` none
+``` 
 openmdao xdsm circuit.sqlite
 ```
